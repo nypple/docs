@@ -64,7 +64,9 @@
               "challenges",
               "login-errors",
               "purchase-attn-and-p-attn",
-              "packages-FAQ"
+              "packages-FAQ",
+              "core-section",
+              "guides/create-videos-from-your-memories"
             ]
           }
         ]
