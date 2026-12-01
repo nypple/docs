@@ -125,5 +125,15 @@
       "youtube": "https://www.youtube.com/@CollectiveMemo",
       "instagram": "https://www.instagram.com/collectivememo/"
     }
-  }
+  },
+  "redirects": [
+    {
+      "source": "/savings-schedual",
+      "destination": "/savings-schedule"
+    },
+    {
+      "source": "/economy-1-1-deep-diveReorder",
+      "destination": "/economy-1-1-deep-dive"
+    }
+  ]
 }
